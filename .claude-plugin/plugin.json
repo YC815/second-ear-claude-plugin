@@ -1,7 +1,7 @@
 {
   "name": "second-ear",
-  "displayName": "second-ear",
-  "version": "1.0.1",
+  "displayName": "SecondEar",
+  "version": "1.0.2",
   "description": "Read your second-ear lecture notes, transcripts and course materials in Claude. Review a class, ask questions about it, or build an exam study guide across lectures. Read-only. second-ear's terms require users to get the speaker's consent before recording.",
   "author": {
     "name": "Yushun Chen",
