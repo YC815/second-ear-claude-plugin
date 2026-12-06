@@ -11,5 +11,8 @@
   "repository": "https://github.com/YC815/second-ear-claude-plugin",
   "license": "MIT",
   "privacyPolicyUrl": "https://2ndear.tschool.cc/privacy",
+  "termsOfServiceUrl": "https://2ndear.tschool.cc/terms",
+  "supportUrl": "https://github.com/YC815/second-ear-claude-plugin/issues",
+  "documentationUrl": "https://github.com/YC815/second-ear-claude-plugin#readme",
   "keywords": ["education", "lecture", "notes", "transcript", "study"]
 }
