@@ -1,6 +1,6 @@
 ---
 name: exam-prep
-description: Use when the user wants a study guide, exam scope summary, or practice questions covering several second-ear lectures (e.g. "期中考範圍整理", "整理這學期統計學的重點", "make a study guide for weeks 3–8").
+description: Use when the user wants a study guide, exam scope summary, or practice questions covering several SecondEar lectures (e.g. "期中考範圍整理", "整理這學期統計學的重點", "make a study guide for weeks 3–8").
 ---
 
 # Build a study guide across lectures
