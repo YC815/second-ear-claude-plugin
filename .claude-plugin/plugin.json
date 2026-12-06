@@ -1,8 +1,8 @@
 {
   "name": "second-ear",
   "displayName": "second-ear",
-  "version": "1.0.0",
-  "description": "Read your second-ear lecture notes, transcripts and course materials in Claude. Review a class, ask questions about it, or build an exam study guide across lectures. Read-only.",
+  "version": "1.0.1",
+  "description": "Read your second-ear lecture notes, transcripts and course materials in Claude. Review a class, ask questions about it, or build an exam study guide across lectures. Read-only. second-ear's terms require users to get the speaker's consent before recording.",
   "author": {
     "name": "Yushun Chen",
     "url": "https://2ndear.tschool.cc"
@@ -14,5 +14,11 @@
   "termsOfServiceUrl": "https://2ndear.tschool.cc/terms",
   "supportUrl": "https://github.com/YC815/second-ear-claude-plugin/issues",
   "documentationUrl": "https://github.com/YC815/second-ear-claude-plugin#readme",
-  "keywords": ["education", "lecture", "notes", "transcript", "study"]
+  "keywords": [
+    "education",
+    "lecture",
+    "notes",
+    "transcript",
+    "study"
+  ]
 }
