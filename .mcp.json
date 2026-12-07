@@ -2,7 +2,7 @@
   "mcpServers": {
     "second-ear": {
       "type": "http",
-      "url": "https://2ndear.tschool.cc/api/mcp"
+      "url": "https://2ndear.app/api/mcp"
     }
   }
 }
